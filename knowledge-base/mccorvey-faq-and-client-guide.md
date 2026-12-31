@@ -3,7 +3,7 @@
 ## General & Consultation Questions
 
 **Q: How do I schedule an introductory consultation with Dr. Michael McCorvey?**  
-A: You can contact our Atlanta corporate office directly by phone at **202-674-6428** or by email at **mmnow2025@outlook.com**. Please share your name, organization name, preferred contact details, and a brief overview of your goals (Federal Contracting, Executive Management, or Nonprofit Development).
+A: You can contact our Atlanta corporate office directly by phone at **202-674-6428** or by email at **info@mccorveyassociates.com**. Please share your name, organization name, preferred contact details, and a brief overview of your goals (Federal Contracting, Executive Management, or Nonprofit Development).
 
 **Q: Where is McCorvey & Associates LLC located, and do you work outside Georgia?**  
 A: Our corporate office is located at **10 Glenlake Parkway, Suite 130, Atlanta, Georgia 30326**. Our primary focus is Georgia and the Southeastern United States, and we pursue qualified consulting engagements **nationally**.
@@ -49,4 +49,4 @@ A: Winning grants requires strong organizational foundations—not just a good m
 ## Leadership & Entity Separation
 
 **Q: Is McCorvey & Associates LLC part of the National Association of Black Defenders (NABD)?**  
-A: No. While Dr. Michael McCorvey is the Founder and CEO of the National Association of Black Defenders (NABD), **McCorvey & Associates LLC is an independent private consulting entity and is legally separate from NABD**. Inquiries regarding federal contracting, corporate management, or nonprofit consulting should be directed to McCorvey & Associates LLC (`202-674-6428` / `mmnow2025@outlook.com`).
+A: No. While Dr. Michael McCorvey is the Founder and CEO of the National Association of Black Defenders (NABD), **McCorvey & Associates LLC is an independent private consulting entity and is legally separate from NABD**. Inquiries regarding federal contracting, corporate management, or nonprofit consulting should be directed to McCorvey & Associates LLC (`202-674-6428` / `info@mccorveyassociates.com`).

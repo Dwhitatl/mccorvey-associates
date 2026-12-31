@@ -16,5 +16,5 @@ Static, GitHub Pages-ready landing page for **McCorvey & Associates LLC** (Princ
 
 ## Optional Customizations
 - **Headshot:** Replace the `.portrait-placeholder` block in `index.html` with an `<img>` tag pointing to Dr. McCorvey's headshot (e.g. `assets/dr-mccorvey.jpg`).
-- **Contact Email:** Currently configured to `mmnow2025@outlook.com` in `index.html` and `script.js`.
+- **Contact Email:** Currently configured to `info@mccorveyassociates.com` in `index.html` and `script.js`.
 - **Serverless Form Backend:** If you want form submissions sent directly without opening an email client, connect Formspree or Web3Forms in `script.js`.

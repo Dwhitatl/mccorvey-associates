@@ -3,7 +3,7 @@
 **Principal and Managing Consultant:** Dr. Michael McCorvey  
 **Corporate Office:** 10 Glenlake Parkway, Suite 130, Atlanta, Georgia 30326  
 **Telephone:** 202-674-6428  
-**Email:** mmnow2025@outlook.com  
+**Email:** info@mccorveyassociates.com  
 **Practice Areas:** Business Consulting | Federal Contracting | Executive Project Management | Nonprofit Development  
 
 ---

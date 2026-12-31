@@ -53,7 +53,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const form = document.getElementById("consultationForm");
   const copyBtn = document.getElementById("copyInquiryBtn");
   const statusEl = document.getElementById("formStatus");
-  const RECIPIENT_EMAIL = "mmnow2025@outlook.com";
+  const RECIPIENT_EMAIL = "info@mccorveyassociates.com";
 
   function buildInquiryPayload() {
     const fullName = document.getElementById("fullName").value.trim();
