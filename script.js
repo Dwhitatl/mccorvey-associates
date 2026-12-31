@@ -119,4 +119,36 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+
+  // 5. Legal Modals (Privacy Policy & Terms/Disclaimers)
+  const modalTriggers = document.querySelectorAll("[data-modal-open]");
+  let activeModal = null;
+
+  function closeActiveModal() {
+    if (!activeModal) return;
+    activeModal.hidden = true;
+    document.body.style.overflow = "";
+    activeModal = null;
+  }
+
+  modalTriggers.forEach((trigger) => {
+    trigger.addEventListener("click", (e) => {
+      e.preventDefault();
+      const targetId = trigger.getAttribute("data-modal-open");
+      const modal = document.getElementById(targetId);
+      if (!modal) return;
+      closeActiveModal();
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+      activeModal = modal;
+    });
+  });
+
+  document.querySelectorAll("[data-modal-close]").forEach((el) => {
+    el.addEventListener("click", closeActiveModal);
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") closeActiveModal();
+  });
 });

@@ -1028,6 +1028,98 @@ a {
   color: #cbd5e1;
 }
 
+.footer-legal-links a {
+  color: var(--gold-500);
+  text-decoration: underline;
+  margin: 0 0.25rem;
+}
+
+.footer-legal-links a:hover {
+  color: var(--white);
+}
+
+/* Legal Modals */
+.legal-modal[hidden] {
+  display: none;
+}
+
+.legal-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  display: grid;
+  place-items: center;
+  padding: 1.5rem;
+}
+
+.legal-modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 22, 27, 0.72);
+  backdrop-filter: blur(3px);
+}
+
+.legal-modal-dialog {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  max-height: 85vh;
+  background: var(--white);
+  color: var(--slate-700);
+  border-radius: var(--radius);
+  border-top: 4px solid var(--copper-600);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.legal-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.15rem 1.5rem;
+  border-bottom: 1px solid var(--border-light);
+  background: var(--ivory-100);
+}
+
+.legal-modal-header h3 {
+  margin: 0;
+  font-size: 1.45rem;
+  color: var(--navy-900);
+}
+
+.legal-modal-close {
+  background: none;
+  border: none;
+  font-size: 1.65rem;
+  line-height: 1;
+  color: var(--slate-600);
+  cursor: pointer;
+  padding: 0.15rem 0.45rem;
+}
+
+.legal-modal-close:hover {
+  color: var(--navy-900);
+}
+
+.legal-modal-body {
+  padding: 1.5rem;
+  overflow-y: auto;
+  font-size: 0.94rem;
+}
+
+.legal-modal-body h4 {
+  font-size: 1.12rem;
+  margin: 1.1rem 0 0.35rem;
+  color: var(--navy-900);
+}
+
+.legal-modal-body a {
+  color: var(--gold-600);
+  text-decoration: underline;
+}
+
 /* Responsive */
 @media (max-width: 960px) {
   .hero-grid,
