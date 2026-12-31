@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mccorvey.aistrategiesllc.com/sitemap.xml
+Sitemap: https://mccorveyassociates.com/sitemap.xml
